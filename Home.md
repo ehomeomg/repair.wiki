@@ -6,7 +6,7 @@
     <br>
     <br>
 	<font color=#ff0000 style=font-size:30px>設備廠商</font><br>
-    <a href="1.htm">1-1. 威強電工業電腦股份有限公司</a><br>
+    <a href="1.html">1-1. 威強電工業電腦股份有限公司</a><br>
     <a href="2.htm">1-2. 研華股份有限公司</a><br>
     <a href="3.htm">1-3. 安潤智慧股份有限公司</a><br>
     <a href="4.htm">1-4. 樺緯物聯股份有限公司</a><br>
